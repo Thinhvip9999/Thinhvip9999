@@ -68,4 +68,4 @@ Jupyter Notebook experiments using **Contrastive Learning** for image-text repre
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)
 
 ---
-⭐ *“I code for real — where Machine Learning meets Web Engineering.”*
+⭐ *“I code for real — where AI meets Web Engineering.”*
