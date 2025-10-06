@@ -21,13 +21,15 @@ Docker, Git, Jupyter, Linux, SQLite, AWS
 
 ### 🚀 Highlight Projects
 
-#### 🏗️ House Construction Simulation  
-A simulation-based model that predicts building costs and material consumption under variable conditions using ML-based estimations.  
-👉 *Python, Numpy, Matplotlib, Regression Models*
+#### 🌲 AI Search Algorithms Collection  
+A collection of fundamental **AI search algorithms** implemented from scratch, including **DFS, BFS, A\*, Dijkstra, and Greedy Best-First Search**.  
+Each algorithm is visualized through **graph-based exploration** and includes step-by-step explanation for educational and research use.  
+👉 *Python, Graph Theory, Search Trees, Visualization*
 
-#### 🧩 Thuy_Dien – Figma to Frontend Automation  
-Frontend base generated from Figma design, integrating with pre-trained AI components for visual feature extraction.  
-👉 *JavaScript, REST API, AI-assisted frontend rendering*
+#### 🤖 Multi-Robot Path Planning in Hybrid Environments  
+Research-driven project proposing an algorithm for **multi-robot pathfinding** in **hybrid static–dynamic environments**, integrating local obstacle avoidance with global path optimization.  
+This project resulted in a **published paper** where I am the **first author**, focusing on improving efficiency and adaptability of cooperative robot navigation systems.  
+👉 *Python, Reinforcement Learning, Path Planning, Simulation, Matplotlib*
 
 #### ⚡ SigLip2  
 Jupyter Notebook experiments using **Contrastive Learning** for image-text representation alignment.  
